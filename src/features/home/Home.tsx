@@ -1,7 +1,7 @@
-import { Suspense } from 'react';
+// import { Suspense } from 'react';
 import Hero from './Hero';
 import SkillSection from './SkillSection';
-import Stats from './Stats';
+// import Stats from './Stats';
 import Divider from '../../ui/Divider';
 import RecentProjects from './RecentProjects';
 
@@ -13,11 +13,11 @@ const Home = () => {
       <Divider />
       <RecentProjects />
       <Divider />
-      <Suspense
+      {/* <Suspense
         fallback={<div className="h-40 animate-pulse bg-muted/20 rounded-xl" />}
       >
         <Stats />
-      </Suspense>
+      </Suspense> */}
     </div>
   );
 };
