@@ -71,7 +71,7 @@ export default function Hero() {
             <Button
               variant="outline"
               className="col-span-2 justify-center px-2 py-2 text-xs sm:col-span-1 sm:px-4 sm:text-sm"
-              href="https://drive.google.com/uc?export=download&id=1bJO-TQLSn_Xqd4QXoKypk6BbHsntOHGh"
+              href="https://drive.google.com/uc?export=download&id=12F6WllbHmqCscJ1yAoTO4dj3w9I7E0UQ"
             >
               <Download size={14} />
               <span>Download CV</span>
