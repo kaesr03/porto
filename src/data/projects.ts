@@ -52,11 +52,20 @@ export const projects: Project[] = [
     githubUrl: 'https://github.com/fatimaah0123/CapstoneAsah_Aura.git',
   },
   {
+    title: 'NgeCamp',
+    description:
+      'A web application I built so that peope can share camp location accross indonesia.',
+    stack: ['javascript', 'express.js', 'HTML', 'Mongodb', 'css', 'bootstrap'],
+    thumbnail: svgThumbnail(2, 'Camp', 'C'),
+    liveUrl: 'https://kemah-1xm1.vercel.app/',
+    githubUrl: 'https://github.com/kaesr03/kemah',
+  },
+  {
     title: 'BetzBread',
     description:
       'A web application I built to help bread shop manage inventory.',
     stack: ['CSS', 'PHP', 'HTML', 'MYsql', 'Laravel'],
-    thumbnail: svgThumbnail(2, 'Bread', 'B'),
+    thumbnail: svgThumbnail(3, 'Bread', 'B'),
     githubUrl: 'https://github.com/kaesr03/rotiLaravel.git',
   },
 ];
