@@ -48,7 +48,7 @@ export const projects: Project[] = [
       'numpy',
     ],
     thumbnail: svgThumbnail(1, 'Predictive Maintenance Copilot', 'P'),
-    liveUrl: 'https://capstone-asah2025-fe.vercel.app/',
+    liveUrl: 'https://fe-caps-asah.vercel.app/',
     githubUrl: 'https://github.com/fatimaah0123/CapstoneAsah_Aura.git',
   },
   {
